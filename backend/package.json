@@ -8,7 +8,7 @@
     "dev": "nodemon server.js"
   },
   "keywords": ["recipes", "api", "mongodb"],
-  "author": "Tu nombre",
+  "author": "Leila",
   "license": "ISC",
   "dependencies": {
     "express": "^4.18.2",

@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000';
+const API_URL = 'https://recipe-backend-vp76.onrender.com';
 
 let allRecipes = [];
 let currentUser = null;
